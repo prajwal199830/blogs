@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BookThali - Read Books Written By Users, Write Your Own Book | TaleThali</title>
+<meta name="description" content="BookThali by TaleThali: read horror books, love story books and motivational books written by users. Become an author, write your own book with cover, index, preface and chapters.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://talethali.in/bookthali/">
+<meta name="theme-color" content="#7c2d12">
+<meta name="keywords" content="bookthali, read books online, write your own book, become an author, horror book, love story book, user written books">
+<meta property="og:title" content="BookThali - Books Written By Our Users">
+<meta property="og:description" content="Open a book, read cover to chapter. Or write your own book on TaleThali.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://talethali.in/bookthali/">
+<meta property="og:site_name" content="TaleThali">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"BookThali","url":"https://talethali.in/bookthali/","description":"Books written by TaleThali users. Horror, love and motivational books.","publisher":{"@type":"Organization","name":"TaleThali","url":"https://talethali.in/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is BookThali?","acceptedAnswer":{"@type":"Answer","text":"BookThali is the book section of TaleThali where users read books written by other users and write their own book with cover, index, preface and chapters."}},{"@type":"Question","name":"How do I write my own book?","acceptedAnswer":{"@type":"Answer","text":"Click Write Your Book, add title, author handle, preface and chapters, add pictures and emojis, then download your book PDF free."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+:root{--t:#431407;--m:#7c4a2d;--c:#fff7ed;--b:#fed7aa;--p:#ea580c;--p2:#db2777}
+body{color:var(--t);line-height:1.6;background:linear-gradient(180deg,#fff7ed,#ffe4e6)}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1120px;margin:auto;padding:0 18px}
+.top{max-width:1120px;margin:auto;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-size:20px;font-weight:950}.logo span{background:linear-gradient(90deg,var(--p),var(--p2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{font-size:13px;color:var(--m);border-left:1px solid var(--b);padding-left:10px;margin-left:10px}
+.btn{display:inline-block;padding:11px 18px;border-radius:99px;border:0;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;font-weight:900;cursor:pointer}
+.btn:active{transform:scale(.96)}
+.hero{text-align:center;padding:34px 18px 14px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.05;letter-spacing:-1.5px}
+h1 span{background:linear-gradient(90deg,var(--p),var(--p2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--m);max-width:700px;margin:12px auto 0}
+.search{max-width:620px;margin:20px auto 0}
+.search input{width:100%;padding:15px 18px;border:1px solid var(--b);border-radius:99px;background:var(--c);color:var(--t);font-size:16px;outline:none}
+.search input:focus{border-color:var(--p)}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px auto 4px}
+.chip{padding:9px 15px;border-radius:99px;border:1px solid var(--b);background:var(--c);color:var(--t);font-weight:850;cursor:pointer}
+.chip.active{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;border-color:transparent}
+section{padding:24px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.sec-head h2{font-size:clamp(24px,4vw,34px)}.sec-head p{color:var(--m)}
+.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.shelf{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.shelf{grid-template-columns:1fr}}
+.book-card{border:0;text-align:left;cursor:pointer;border-radius:8px 20px 20px 8px;padding:26px 22px 22px 30px;color:#fff;position:relative;overflow:hidden;transition:transform .2s;box-shadow:0 18px 38px rgba(0,0,0,.18);min-height:230px;display:flex;flex-direction:column}
+.book-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;background:rgba(0,0,0,.28)}
+.book-card:hover{transform:translateY(-5px) rotate(-.6deg)}
+.book-card .emoji{font-size:42px}
+.book-card h3{font-size:24px;line-height:1.2;margin:10px 0 6px}
+.book-card p{opacity:.9;font-size:14px}
+.book-card .meta{margin-top:auto;padding-top:16px;font-weight:900;font-size:13px;display:flex;justify-content:space-between;gap:10px}
+.b1{background:linear-gradient(150deg,#111827,#7c2d12)}.b2{background:linear-gradient(150deg,#831843,#db2777)}
+.b3{background:linear-gradient(150deg,#134e4a,#0f766e)}.b4{background:linear-gradient(150deg,#7c2d12,#ea580c)}
+.b5{background:linear-gradient(150deg,#312e81,#7c3aed)}.b6{background:linear-gradient(150deg,#713f12,#ca8a04)}
+#empty{display:none;text-align:center;color:var(--m);font-weight:800;padding:30px}
+.cta{text-align:center;background:linear-gradient(135deg,#7c2d12,#db2777);color:#fff;border-radius:28px;padding:42px 22px}
+.cta h2{font-size:clamp(26px,4vw,40px);margin-bottom:10px}
+.cta p{opacity:.92;max-width:640px;margin:0 auto 20px}.cta .btn{background:#fff;color:#9a3412}
+.faq{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:820px){.faq{grid-template-columns:1fr}}
+.faq article{background:var(--c);border:1px solid var(--b);border-radius:20px;padding:22px}
+.faq p{color:var(--m)}
+footer{text-align:center;padding:34px 18px;color:var(--m);border-top:1px solid var(--b)}
+/* reader */
+.reader{position:fixed;inset:0;z-index:120;background:rgba(20,6,0,.74);display:none;place-items:center;padding:16px}
+.reader.open{display:grid}
+.book-ui{width:min(760px,100%);max-height:94dvh;display:flex;flex-direction:column}
+.page{background:#fffaf0;color:#292524;border-radius:6px 18px 18px 6px;padding:38px 40px;overflow:auto;min-height:520px;position:relative;box-shadow:inset 18px 0 28px rgba(0,0,0,.08),0 30px 70px rgba(0,0,0,.4);animation:pageIn .38s ease;font-family:Georgia,serif}
+@keyframes pageIn{from{opacity:0;transform:perspective(900px) rotateY(-7deg) translateX(18px)}}
+.page::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:linear-gradient(90deg,rgba(0,0,0,.18),transparent)}
+.page .pno{position:absolute;bottom:16px;right:22px;color:#a8a29e;font-weight:800;font-size:13px;font-family:system-ui}
+.page h2{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:12px 0}
+.page h3{font-size:26px;margin-bottom:16px}
+.page p{font-size:17px;line-height:1.85;margin-bottom:14px;white-space:pre-wrap}
+.page img{max-width:100%;border-radius:12px;margin:12px 0}
+.page .center{text-align:center;padding-top:52px}.page .big{font-size:64px}
+.toc{list-style:none;font-family:system-ui}
+.toc li{display:flex;justify-content:space-between;gap:14px;padding:12px 4px;border-bottom:1px dashed #d6d3d1;font-weight:750;cursor:pointer}
+.toc li:hover{color:#ea580c}
+.reader-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.reader-nav button{padding:12px 18px;border-radius:99px;border:0;font-weight:950;cursor:pointer;background:#fff;color:#431407}
+.reader-nav button:disabled{opacity:.4}
+.reader-nav .close-r{background:linear-gradient(135deg,#ea580c,#db2777);color:#fff}
+#pageLabel{color:#fff;font-weight:900}
+@media(max-width:560px){.page{padding:28px 24px;min-height:460px}}
+</style>
+</head>
+<body>
+<div class="top">
+<a class="logo" href="../index.html">🍽 Tale<span>Thali</span><small>BookThali</small></a>
+<a class="btn" href="../write-book.html">✍ Write Your Book</a>
+</div>
+
+<main class="wrap">
+<div class="hero">
+<h1>Books Written <span>By Our Users</span></h1>
+<p>Open a book and read like an actual book — cover, index, preface, chapters. Or become an author and write your own.</p>
+<div class="search"><input id="q" type="search" placeholder="🔍 Search books... horror, love, author"></div>
+<div class="chips" id="chips">
+<button class="chip active" data-cat="all">📚 All Books</button>
+<button class="chip" data-cat="Horror">👻 Horror</button>
+<button class="chip" data-cat="Love Story">💞 Love Story</button>
+<button class="chip" data-cat="Mystery">🕵 Mystery</button>
+<button class="chip" data-cat="Motivational">🔥 Motivational</button>
+<button class="chip" data-cat="Comedy">😂 Comedy</button>
+</div>
+</div>
+
+<section>
+<div class="sec-head"><div><h2>📚 Bookshelf</h2><p id="count"></p></div></div>
+<div class="shelf" id="shelf"></div>
+<p id="empty">🥣 No book found. Try horror, love or an author @handle.</p>
+</section>
+
+<section>
+<div class="cta">
+<h2>✍ Become an Author</h2>
+<p>Write your book like a real book — cover, index, preface, chapters. Add pictures and emojis, download PDF free.</p>
+<a class="btn" href="../write-book.html">Write Your Own Book →</a>
+</div>
+</section>
+
+<section>
+<div class="sec-head"><div><h2>❓ About BookThali</h2></div></div>
+<div class="faq">
+<article><h3>What is BookThali?</h3><p>BookThali is the book section of TaleThali where users read books written by other users and write their own book.</p></article>
+<article><h3>How do I write my own book?</h3><p>Click Write Your Book, add title, @handle, preface and chapters, add pictures and emojis, download PDF free.</p></article>
+<article><h3>No idea for a book?</h3><p>Use the Book Generator to get title, characters and 10 chapters, then write them chapter by chapter.</p></article>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="logo">🍽 Tale<span>Thali</span></div>
+<p>Connect people based on stories. Username only. No email.</p>
+<p style="margin-top:10px"><a href="../index.html">Home</a> · <a href="../blogthali/">BlogThali</a> · <a href="./">BookThali</a> · <a href="../write-book.html">Write a Book</a> · <a href="../book-generator.html">Book Generator</a></p>
+<p>© 2026 TaleThali · BookThali</p>
+</footer>
+
+<div class="reader" id="reader" role="dialog" aria-label="Book reader">
+<div class="book-ui">
+<div class="page" id="page"></div>
+<div class="reader-nav">
+<button id="prevPage">← Prev</button><span id="pageLabel"></span>
+<button id="nextPage">Next →</button><button class="close-r" id="closeReader">✕ Close</button>
+</div></div></div>
+
+<script>
+let BOOKS=[
+{title:"The Last Train from Nagpur",author:"@pikkke",emoji:"👻",genre:"Horror",cls:"b1",reads:"2.4k",
+ preface:"This book started as one story on TaleThali. Readers kept asking what happened after 2 AM, so I wrote the full book. Read it at night, if you dare.\n\n— @pikkke",
+ chapters:[
+  {title:"Chapter 1: Arrival",text:"The train reached Nagpur at 1:47 AM, thirteen minutes before the calls were supposed to start.\n\nAarav did not know that yet. The watchman looked at his bag, then at his face, and said only one line:\n\n'Beta, if someone calls your name tonight, do not answer.' 🌙",images:[]},
+  {title:"Chapter 2: First Call at 2 AM",text:"At exactly 2:00 AM, his phone rang. No number. No name.\n\nHe picked up. Silence. Then a woman whispered his childhood name — the name only his mother used.\n\n'Beta... darwaza khol.' 😱",images:[]},
+  {title:"Chapter 3: The Locked Floor",text:"The lift stopped at a floor that was not on the buttons.\n\nWet footprints going inside room 404.\n\nNone coming out. 👣",images:[]}]},
+{title:"One Thali, Two Hearts",author:"@tangyqueen",emoji:"💞",genre:"Love Story",cls:"b2",reads:"1.8k",
+ preface:"For everyone who met love at a food table and pretended it was coincidence.\n\n— @tangyqueen",
+ chapters:[
+  {title:"Chapter 1: Same Table",text:"Every Sunday at 1 PM, Aarav ordered the same thali at the same corner table.\n\nThat Sunday, someone was already sitting there. 🍽",images:[]},
+  {title:"Chapter 2: The Forgotten Book",text:"She left her book behind. Inside the last page:\n\n'Chapter 2? — @tangyqueen' 💞",images:[]},
+  {title:"Chapter 3: Thali For Two",text:"'You order too much,' she said.\n'You eat from my plate,' he said.\n\nThe waiter brought one thali. For two. 🌶",images:[]}]},
+{title:"From Nothing",author:"@midnightowl",emoji:"🔥",genre:"Motivational",cls:"b3",reads:"3.1k",
+ preface:"I grew up in one room. Every chapter is one decision that changed my life.\n\n— @midnightowl",
+ chapters:[
+  {title:"Chapter 1: One Room",text:"He counted the money twice. It did not become more.\n\nToday, no zero day. 🔥",images:[]},
+  {title:"Chapter 2: First 7 Days",text:"Day 1: Failed.\nDay 2: Failed again.\nDay 3: Small win.\n\nMotivation did not save him. A system did. 💪",images:[]},
+  {title:"Chapter 3: People Who Laughed",text:"He wrote their names in a notebook. Not for revenge.\n\nFor fuel. ✨",images:[]}]}
+];
+let cat="all",curBook=null,pages=[],curPage=0;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]));
+
+function render(){
+ const term=$("q").value.trim().toLowerCase();
+ const list=BOOKS.map((b,i)=>({...b,i})).filter(b=>
+  (cat==="all"||b.genre===cat)&&
+  (!term||(b.title+" "+b.author+" "+b.genre).toLowerCase().includes(term)));
+ $("shelf").innerHTML=list.map(b=>`
+ <button class="book-card ${b.cls||"b4"}" data-book="${b.i}">
+  <div class="emoji">${b.emoji||"📚"}</div><h3>${esc(b.title)}</h3>
+  <p>${esc(b.genre)} · ${b.chapters.length} chapters</p>
+  <div class="meta"><span>by ${esc(b.author)}</span><span>👀 ${b.reads||0} · Read →</span></div>
+ </button>`).join("");
+ $("empty").style.display=list.length?"none":"block";
+ $("count").textContent=list.length+" book(s) on the shelf";
+}
+$("chips").onclick=e=>{const b=e.target.closest("[data-cat]");if(!b)return;
+ document.querySelectorAll(".chip").forEach(c=>c.classList.remove("active"));
+ b.classList.add("active");cat=b.dataset.cat;render();};
+$("q").oninput=render;
+
+function openBook(i){
+ curBook=BOOKS[i];
+ pages=[{type:"cover"},{type:"index"},{type:"preface"},
+  ...curBook.chapters.map((c,j)=>({type:"chapter",j}))];
+ curPage=0;$("reader").classList.add("open");showPage();
+}
+function showPage(){
+ const p=pages[curPage],b=curBook;let html="";
+ if(p.type==="cover")html=`<div class="center"><div class="big">${b.emoji||"📚"}</div>
+  <h2>${esc(b.title)}</h2><p>${esc(b.genre)} · A TaleThali Book</p>
+  <p style="font-weight:900;font-size:19px">by ${esc(b.author)}</p><p>🍽 TaleThali</p></div>`;
+ if(p.type==="index")html=`<h3>📑 Index</h3><ul class="toc">
+  <li data-go="2"><span>Preface</span><span>3</span></li>
+  ${b.chapters.map((c,j)=>`<li data-go="${j+3}"><span>${esc(c.title)}</span><span>${j+4}</span></li>`).join("")}
+  </ul><p style="margin-top:16px">Tap any chapter to jump there.</p>`;
+ if(p.type==="preface")html=`<h3>✍ Preface</h3><p>${esc(b.preface||"")}</p>`;
+ if(p.type==="chapter"){const c=b.chapters[p.j];
+  html=`<h3>${esc(c.title)}</h3>
+  ${(c.images||[]).map(src=>`<img src="${src}" alt="">`).join("")}
+  <p>${esc(c.text)}</p>
+  ${p.j===b.chapters.length-1?`<p style="text-align:center;font-weight:900;margin-top:24px">— The End —<br><a href="../write-book.html" style="color:#ea580c">✍ Write Your Own Book →</a></p>`:""}`;}
+ $("page").innerHTML=html+`<span class="pno">${curPage+1} / ${pages.length}</span>`;
+ $("page").scrollTop=0;
+ $("pageLabel").textContent=`Page ${curPage+1}/${pages.length}`;
+ $("prevPage").disabled=curPage===0;$("nextPage").disabled=curPage===pages.length-1;
+ $("page").querySelectorAll("[data-go]").forEach(li=>li.onclick=()=>{curPage=+li.dataset.go;showPage();});
+}
+$("shelf").onclick=e=>{const c=e.target.closest("[data-book]");if(c)openBook(+c.dataset.book);};
+$("nextPage").onclick=()=>{if(curPage<pages.length-1){curPage++;showPage();}};
+$("prevPage").onclick=()=>{if(curPage>0){curPage--;showPage();}};
+$("closeReader").onclick=()=>$("reader").classList.remove("open");
+$("reader").onclick=e=>{if(e.target===$("reader"))$("reader").classList.remove("open");};
+document.addEventListener("keydown",e=>{
+ if(!$("reader").classList.contains("open"))return;
+ if(e.key==="ArrowRight")$("nextPage").onclick();
+ if(e.key==="ArrowLeft")$("prevPage").onclick();
+ if(e.key==="Escape")$("reader").classList.remove("open");});
+let tx=0;$("page").ontouchstart=e=>tx=e.touches[0].clientX;
+$("page").ontouchend=e=>{const dx=e.changedTouches[0].clientX-tx;
+ if(dx<-50)$("nextPage").onclick();if(dx>50)$("prevPage").onclick();};
+render();
+</script>
+
+<script type="module">
+/* Live books from Firebase collection "books" (status: published).
+   Sample books stay if collection is empty, page never looks blank. */
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, query, where, getDocs }
+  from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const firebaseConfig = {
+  apiKey: "AIzaSyBIkvI7RPZr3bP172v8H_sQYCj5sr953nE",
+  authDomain: "talethali.firebaseapp.com",
+  projectId: "talethali",
+  storageBucket: "talethali.firebasestorage.app",
+  messagingSenderId: "26939382062",
+  appId: "1:26939382062:web:c0eb9b216faad02813c2bf",
+  measurementId: "G-CC8NT2PJSP"
+};
+try{
+  const db=getFirestore(initializeApp(firebaseConfig));
+  const snap=await getDocs(query(collection(db,"books"),where("status","==","published")));
+  const cls=["b1","b2","b3","b4","b5","b6"];
+  const live=snap.docs.map(d=>({id:d.id,...d.data()}))
+   .sort((a,b)=>(b.createdAt?.seconds||0)-(a.createdAt?.seconds||0))
+   .map((x,i)=>({title:x.title||"Untitled Book",author:x.author||"@author",
+     emoji:x.emoji||"📚",genre:x.genre||"Horror",cls:cls[i%cls.length],
+     reads:x.reads||0,preface:x.preface||"",
+     chapters:(x.chapters&&x.chapters.length?x.chapters:[{title:"Chapter 1",text:"",images:[]}])}));
+  if(live.length){BOOKS.unshift(...live);render();}
+}catch(e){console.log("BookThali Firebase:",e.message)}
+</script>
+</body>
+</html>
