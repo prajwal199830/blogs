@@ -2,88 +2,64 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>TaleThali - Connect People Based On Stories</title>
-<meta name="description" content="TaleThali is a story-sharing thali. Username only, no email. Serve your story, join City Thali Battle, taste Today's Chutney and connect people based on stories.">
-<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaleThali - Connect People Based On Stories | Horror, Love & Real Stories</title>
+<meta name="description" content="TaleThali is a story-sharing thali. Username only, no email. Serve your story, read horror stories, love stories and real confessions, join City Thali Battle, taste Today's Chutney and connect people based on stories.">
+<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://talethali.in/">
 <meta name="theme-color" content="#7c2d12">
-
+<meta name="yandex-verification" content="e03faa7b700b43b2">
+<meta name="keywords" content="TaleThali, thali, stories, horror stories, love stories, find your love, dating stories, confessions, story sharing, anonymous stories">
 <meta property="og:title" content="TaleThali - Connect People Based On Stories">
 <meta property="og:description" content="100 stories. One thali. Username only, no email. Serve your story on TaleThali.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://talethali.in/">
 <meta property="og:site_name" content="TaleThali">
-<meta name="yandex-verification" content="e03faa7b700b43b2" />
-  
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="TaleThali - Connect People Based On Stories">
+<meta name="twitter:description" content="Username only, no email. Horror, love and real stories on one thali. Serve your story.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TaleThali","url":"https://talethali.in/","description":"Connect people based on stories. Username only, no email. Horror stories, love stories, confessions and City Thali Battle on one thali.","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://talethali.in/?search={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"TaleThali","url":"https://talethali.in/","slogan":"Connect People Based On Stories"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is TaleThali?","acceptedAnswer":{"@type":"Answer","text":"TaleThali is a story-sharing platform shaped like a thali, where categories are dishes and katoris. Connect people based on stories, with username only and no email."}},{"@type":"Question","name":"Do I need email to join TaleThali?","acceptedAnswer":{"@type":"Answer","text":"No. TaleThali is username only. Your @handle is your identity, no email needed."}},{"@type":"Question","name":"What stories can I read on TaleThali?","acceptedAnswer":{"@type":"Answer","text":"Horror stories, love stories, sweet stories, spicy confessions, tangy twists, comfort memories, Today's Chutney prompts and City Thali Battle stories."}}]}</script>
+<style>
+/* light cool layer: transform/opacity only, no blur/particles */
+.blob{position:fixed;width:480px;height:480px;border-radius:50%;z-index:-1;pointer-events:none;opacity:.5}
+.b1{left:-170px;top:-170px;background:radial-gradient(circle,rgba(249,115,22,.4),transparent 65%);animation:drift 15s ease-in-out infinite alternate}
+.b2{right:-170px;top:140px;background:radial-gradient(circle,rgba(236,72,153,.32),transparent 65%);animation:drift 19s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(55px,38px) scale(1.1)}}
+#toast{position:fixed;left:50%;top:72px;transform:translate(-50%,-14px);z-index:90;background:#431407;color:#fff;padding:11px 18px;border-radius:99px;font-weight:800;font-size:14px;opacity:0;pointer-events:none;transition:.35s;white-space:nowrap;max-width:94vw;overflow:hidden;text-overflow:ellipsis}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+button{transition:transform .15s}button:active{transform:scale(.96)}
+.card-section{transition:transform .18s}.card-section:hover{transform:translateY(-3px)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+::selection{background:#fb923c;color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
 </head>
-
 <body>
-
-<!-- Welcome Animation -->
-<div class="welcome-overlay" id="welcomeOverlay" aria-hidden="true">
-  <div class="welcome-content">
-    <div class="welcome-thali">🍽️</div>
-    <div class="welcome-small">Welcome to TaleThali</div>
-    <h2>Connect People<br><span>Based On Stories</span></h2>
-    <p>100 stories. One thali. Your story is the next katori 🌶️</p>
-
-    <div class="welcome-tools">
-      <span>🍯</span>
-      <span>🌶️</span>
-      <span>🍋</span>
-      <span>🍚</span>
-      <span>🥣</span>
-      <span>💞</span>
-    </div>
-  </div>
-
-  <div class="welcome-wave"></div>
-  <div class="welcome-wave w2"></div>
-  <div class="welcome-wave w3"></div>
-</div>
-
-<!-- Animated Background -->
-<div class="bg-scene" aria-hidden="true">
-  <div class="aurora aurora-1"></div>
-  <div class="aurora aurora-2"></div>
-  <div class="aurora aurora-3"></div>
-  <div class="stars"></div>
-
-  <div class="float-icon" style="--x:6%;--y:18%;--d:0s">🍽️</div>
-  <div class="float-icon" style="--x:88%;--y:16%;--d:1.2s">🌶️</div>
-  <div class="float-icon" style="--x:13%;--y:62%;--d:2s">🥣</div>
-  <div class="float-icon" style="--x:92%;--y:58%;--d:.6s">🍯</div>
-  <div class="float-icon" style="--x:76%;--y:84%;--d:1.7s">💞</div>
-  <div class="float-icon" style="--x:4%;--y:86%;--d:2.6s">🍋</div>
-
-  <div class="wave wave-1"></div>
-  <div class="wave wave-2"></div>
-  <div class="wave wave-3"></div>
-</div>
-
-<div class="cursor-glow" aria-hidden="true"></div>
-<div class="scroll-progress" aria-hidden="true"></div>
+<div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
+<div id="toast">🍽 Welcome to TaleThali · 100 stories. One thali.</div>
 
 <header>
   <div class="logo">🍽 Tale<span>Thali</span></div>
-
   <div class="header-right">
-    <input type="text" id="search" placeholder="Search dish...">
-    <button id="darkToggle">🌙</button>
+    <input type="text" id="search" placeholder="Search dish..." aria-label="Search stories">
+    <button id="darkToggle" aria-label="Toggle dark mode">🌙</button>
     <button id="inboxBtn" class="icon-btn hidden">📩 <span id="inboxCount" class="badge"></span></button>
     <button id="serveBtn" class="serve-btn">Serve Story</button>
-
     <div id="authArea">
       <button id="loginBtn" class="auth-btn">Login / Sign Up</button>
-
       <div id="userArea" class="hidden">
         <span id="userHandle" class="handle"></span>
         <span id="streakDisplay" class="streak">🔥0</span>
-        <button id="profileBtn">⚙</button>
+        <button id="profileBtn" aria-label="Profile">⚙</button>
         <button id="logoutBtn">Logout</button>
       </div>
     </div>
@@ -92,46 +68,15 @@
 
 <main id="homeView">
   <section class="hero">
-    <div class="hero-badge">🍽️ USERNAME ONLY • NO EMAIL • CITY BATTLE LIVE</div>
-
+    <div class="hero-badge">🍽 USERNAME ONLY • NO EMAIL • CITY BATTLE LIVE</div>
     <h1>Connect People <span>Based On Stories</span></h1>
     <p class="subtitle">Username Only • No Email • @pikkke Style • City Battle Live</p>
-
-    <div class="thali-plate">
-      <span class="katori k1">🍯</span>
-      <span class="katori k2">🌶️</span>
-      <span class="katori k3">🍋</span>
-      <span class="katori k4">🍚</span>
-      <span class="katori k5">🥣</span>
-      <span class="katori k6">💞</span>
-
-      <div class="thali-center">
-        <h2>TaleThali</h2>
-        <p>100 Stories. One Thali.</p>
-      </div>
+    <div class="thali-plate" aria-hidden="true">
+      <span class="katori k1">🍯</span><span class="katori k2">🌶</span><span class="katori k3">🍋</span>
+      <span class="katori k4">🍚</span><span class="katori k5">🥣</span><span class="katori k6">💞</span>
+      <div class="thali-center"><h2>TaleThali</h2><p>100 Stories. One Thali.</p></div>
     </div>
-
-    <div class="ticker" aria-label="TaleThali tastes">
-      <div class="ticker-track">
-        <span><b>Sweet</b> Stories 🍯</span>
-        <span><b>Spicy</b> Confessions 🌶️</span>
-        <span><b>Tangy</b> Twists 🍋</span>
-        <span><b>Comfort</b> Memories 🍚</span>
-        <span><b>City</b> Thali Battle 🏆</span>
-        <span><b>Today's</b> Chutney 🥣</span>
-        <span><b>Secret</b> Katori 🤫</span>
-        <span><b>Thali</b> For Two 💞</span>
-
-        <span><b>Sweet</b> Stories 🍯</span>
-        <span><b>Spicy</b> Confessions 🌶️</span>
-        <span><b>Tangy</b> Twists 🍋</span>
-        <span><b>Comfort</b> Memories 🍚</span>
-        <span><b>City</b> Thali Battle 🏆</span>
-        <span><b>Today's</b> Chutney 🥣</span>
-        <span><b>Secret</b> Katori 🤫</span>
-        <span><b>Thali</b> For Two 💞</span>
-      </div>
-    </div>
+    <div class="ticker" aria-label="TaleThali tastes"><div class="ticker-track" id="tickerTrack"></div></div>
   </section>
 
   <section id="cityBattle" class="card-section battle-card">
@@ -144,8 +89,7 @@
   <section id="streakSection" class="card-section hidden">
     <h2>🔥 Your Streak</h2>
     <div id="streakCalendar" class="streak-cal"></div>
-    <p id="streakText"></p>
-    <div id="streakBadges"></div>
+    <p id="streakText"></p><div id="streakBadges"></div>
   </section>
 
   <section id="chutneySection" class="card-section chutney-card">
@@ -165,7 +109,7 @@
     <div id="topSpicyList"></div>
   </section>
 
-  <section class="filters">
+  <section class="filters" aria-label="Filter by taste">
     <button class="filter-btn active" data-taste="all">All</button>
     <button class="filter-btn" data-taste="sweet">Sweet 🍯</button>
     <button class="filter-btn" data-taste="spicy">Spicy 🌶</button>
@@ -175,41 +119,36 @@
   </section>
 
   <section id="tasteMatch" class="card-section hidden">
-    <h2>💘 Your Taste Match</h2>
-    <div id="tasteMatchList"></div>
+    <h2>💘 Your Taste Match</h2><div id="tasteMatchList"></div>
   </section>
 
   <section id="thaliProgress" class="card-section hidden">
     <h2>🍽 Full Thali Progress</h2>
     <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
-    <p id="progressText"></p>
-    <div id="badgeDisplay"></div>
+    <p id="progressText"></p><div id="badgeDisplay"></div>
   </section>
 
-  <section id="categoryGrid" class="grid"></section>
+  <section id="categoryGrid" class="grid" aria-label="Story categories"></section>
+
+  <section class="card-section">
+    <h2>🍽 What is TaleThali?</h2>
+    <p>TaleThali is a story-sharing thali where categories are dishes and katoris. Read <strong>horror stories</strong>, <strong>love stories</strong>, spicy confessions and comfort memories. Username only, no email — your @handle is your identity. Serve your story, join <strong>City Thali Battle</strong>, taste Today's Chutney, and connect people based on stories.</p>
+  </section>
 </main>
 
 <section id="categoryView" class="hidden page-view">
   <button class="back" onclick="showHome()">← Back</button>
-
   <div class="category-header">
     <div id="catEmoji" class="big-bowl">🍲</div>
-    <div>
-      <h1 id="catName"></h1>
-      <p id="catDish"></p>
-      <p id="catDesc"></p>
-    </div>
+    <div><h1 id="catName"></h1><p id="catDish"></p><p id="catDesc"></p></div>
   </div>
-
   <div id="blogList" class="blog-list"></div>
 </section>
 
 <section id="blogView" class="hidden page-view">
   <button class="back" onclick="backToCategory()">← Back</button>
-
   <article id="blogArticle"></article>
   <div id="chainNav" class="chain-nav hidden"></div>
-
   <section class="actions">
     <button id="chillyBtn" class="fire-btn">🌶 Chilly (<span id="chillyCount">0</span>) <span id="chillyLevel"></span></button>
     <div class="heat-meter"><div id="heatFill" class="heat-fill"></div></div>
@@ -217,7 +156,6 @@
     <button id="chainBtn" class="msg-btn">🔗 Continue Chain</button>
     <button id="messageAuthorBtn" class="msg-btn">💬 Message Author</button>
   </section>
-
   <section class="comments-section">
     <h3>Comments</h3>
     <div id="commentsList"></div>
@@ -228,91 +166,70 @@
   </section>
 </section>
 
-<!-- Auth Modal - Username Only -->
-<div id="authModal" class="modal hidden">
-  <div class="modal-content">
-    <span class="close" onclick="closeAuthModal()">&times;</span>
-    <div class="modal-emoji">🍽️</div>
-    <div class="tabs"><button id="loginTab" class="active">Login</button><button id="signupTab">Sign Up</button></div>
-    <p class="small">No email needed. Your @handle is your identity.</p>
-    <input type="text" id="authUsername" placeholder="@username (e.g. @pikkke)">
-    <input type="password" id="authPass" placeholder="Password">
-    <select id="citySelect">
-      <option value="">Select Your City</option>
-      <option>Mumbai</option><option>Pune</option><option>Nashik</option><option>Delhi</option><option>Bangalore</option><option>Hyderabad</option><option>Kolkata</option><option>Chennai</option><option>Nagpur</option><option>Indore</option><option>Jaipur</option><option>Lucknow</option><option>Ahmedabad</option><option>Surat</option><option>Other</option>
-    </select>
-    <div id="handlePreview" class="handle-preview"></div>
-    <button id="authSubmit">Login</button>
-    <p id="authStatus"></p>
-  </div>
-</div>
+<div id="authModal" class="modal hidden"><div class="modal-content">
+  <span class="close" onclick="closeAuthModal()">&times;</span>
+  <div class="modal-emoji">🍽</div>
+  <div class="tabs"><button id="loginTab" class="active">Login</button><button id="signupTab">Sign Up</button></div>
+  <p class="small">No email needed. Your @handle is your identity.</p>
+  <input type="text" id="authUsername" placeholder="@username (e.g. @pikkke)" autocomplete="username">
+  <input type="password" id="authPass" placeholder="Password" autocomplete="current-password">
+  <select id="citySelect">
+    <option value="">Select Your City</option>
+    <option>Mumbai</option><option>Pune</option><option>Nashik</option><option>Delhi</option><option>Bangalore</option><option>Hyderabad</option><option>Kolkata</option><option>Chennai</option><option>Nagpur</option><option>Indore</option><option>Jaipur</option><option>Lucknow</option><option>Ahmedabad</option><option>Surat</option><option>Other</option>
+  </select>
+  <div id="handlePreview" class="handle-preview"></div>
+  <button id="authSubmit">Login</button><p id="authStatus"></p>
+</div></div>
 
-<div id="addModal" class="modal hidden">
-  <div class="modal-content">
-    <span class="close" onclick="closeModal()">&times;</span>
-    <div class="modal-emoji">🌶️</div>
-    <h2>Serve Your Story</h2>
-    <select id="categorySelect"></select>
-    <input type="text" id="subjectInput" placeholder="Subject">
-    <textarea id="detailsInput" placeholder="Your story..."></textarea>
-    <label class="check-label"><input type="checkbox" id="isChainCheck"> Continue chain</label>
-    <input type="text" id="chainParentInput" placeholder="Parent slug" class="hidden">
-    <button onclick="saveStory()" id="saveBtn">Serve →</button>
-    <p id="saveStatus"></p>
-  </div>
-</div>
+<div id="addModal" class="modal hidden"><div class="modal-content">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <div class="modal-emoji">🌶</div><h2>Serve Your Story</h2>
+  <select id="categorySelect"></select>
+  <input type="text" id="subjectInput" placeholder="Subject">
+  <textarea id="detailsInput" placeholder="Your story..."></textarea>
+  <label class="check-label"><input type="checkbox" id="isChainCheck"> Continue chain</label>
+  <input type="text" id="chainParentInput" placeholder="Parent slug" class="hidden">
+  <button onclick="saveStory()" id="saveBtn">Serve →</button><p id="saveStatus"></p>
+</div></div>
 
-<div id="messageModal" class="modal hidden">
-  <div class="modal-content">
-    <span class="close" onclick="closeMessageModal()">&times;</span>
-    <div class="modal-emoji">💬</div>
-    <h3>Request to <span id="msgToHandle"></span></h3>
-    <textarea id="messageText" placeholder="Why you want to connect..."></textarea>
-    <button onclick="sendMessageRequest()">Send Request</button>
-    <p id="messageStatus"></p>
-  </div>
-</div>
+<div id="messageModal" class="modal hidden"><div class="modal-content">
+  <span class="close" onclick="closeMessageModal()">&times;</span>
+  <div class="modal-emoji">💬</div>
+  <h3>Request to <span id="msgToHandle"></span></h3>
+  <textarea id="messageText" placeholder="Why you want to connect..."></textarea>
+  <button onclick="sendMessageRequest()">Send Request</button><p id="messageStatus"></p>
+</div></div>
 
-<div id="profileModal" class="modal hidden">
-  <div class="modal-content">
-    <span class="close" onclick="closeProfileModal()">&times;</span>
-    <div class="modal-emoji">⚙️</div>
-    <h3>Profile</h3>
-    <p>Handle: <span id="profileHandle"></span></p>
-    <input type="text" id="newHandleInput" placeholder="New @handle">
-    <button onclick="updateHandle()">Update Handle</button>
-    <hr>
-    <label class="check-label"><input type="checkbox" id="allowRequestsToggle"> Allow requests</label>
-    <button onclick="saveProfileSettings()">Save</button>
-    <p id="profileStatus"></p>
-  </div>
-</div>
+<div id="profileModal" class="modal hidden"><div class="modal-content">
+  <span class="close" onclick="closeProfileModal()">&times;</span>
+  <div class="modal-emoji">⚙</div><h3>Profile</h3>
+  <p>Handle: <span id="profileHandle"></span></p>
+  <input type="text" id="newHandleInput" placeholder="New @handle">
+  <button onclick="updateHandle()">Update Handle</button><hr>
+  <label class="check-label"><input type="checkbox" id="allowRequestsToggle"> Allow requests</label>
+  <button onclick="saveProfileSettings()">Save</button><p id="profileStatus"></p>
+</div></div>
 
-<div id="inboxModal" class="modal hidden">
-  <div class="modal-content large">
-    <span class="close" onclick="closeInbox()">&times;</span>
-    <h3>📩 Inbox</h3>
-    <div class="tabs">
-      <button id="reqTab" class="active" onclick="showInboxTab('requests')">Requests</button>
-      <button id="chatTab" onclick="showInboxTab('chats')">Chats</button>
+<div id="inboxModal" class="modal hidden"><div class="modal-content large">
+  <span class="close" onclick="closeInbox()">&times;</span>
+  <h3>📩 Inbox</h3>
+  <div class="tabs">
+    <button id="reqTab" class="active" onclick="showInboxTab('requests')">Requests</button>
+    <button id="chatTab" onclick="showInboxTab('chats')">Chats</button>
+  </div>
+  <div id="requestsList"></div><div id="chatsList" class="hidden"></div>
+  <div id="chatMessages" class="hidden">
+    <button onclick="backToChats()">← Back</button>
+    <h4 id="chatWith"></h4><div id="messagesList"></div>
+    <div class="comment-input">
+      <input type="text" id="chatInput" placeholder="Type...">
+      <button onclick="sendChatMessage()">Send</button>
     </div>
-    <div id="requestsList"></div>
-    <div id="chatsList" class="hidden"></div>
-
-    <div id="chatMessages" class="hidden">
-      <button onclick="backToChats()">← Back</button>
-      <h4 id="chatWith"></h4>
-      <div id="messagesList"></div>
-      <div class="comment-input">
-        <input type="text" id="chatInput" placeholder="Type...">
-        <button onclick="sendChatMessage()">Send</button>
-      </div>
-      <div id="thaliForTwoBanner" class="hidden">
-        <p>💞 Thali For Two unlocked! <button onclick="createThaliForTwo()">Co-write →</button></p>
-      </div>
+    <div id="thaliForTwoBanner" class="hidden">
+      <p>💞 Thali For Two unlocked! <button onclick="createThaliForTwo()">Co-write →</button></p>
     </div>
   </div>
-</div>
+</div></div>
 
 <footer>
   <div class="footer-logo">🍽 Tale<span>Thali</span></div>
@@ -321,108 +238,17 @@
 </footer>
 
 <script>
-/* Welcome animation on first click */
-const welcomeOverlay = document.getElementById("welcomeOverlay");
-let welcomePlayed = false;
-
-for(let i = 0; i < 26; i++){
-  const bubble = document.createElement("span");
-  const size = 8 + Math.random() * 32;
-  bubble.className = "welcome-bubble";
-  bubble.style.width = size + "px";
-  bubble.style.height = size + "px";
-  bubble.style.left = Math.random() * 100 + "%";
-  bubble.style.animationDelay = (Math.random() * 1.3) + "s";
-  welcomeOverlay.appendChild(bubble);
-}
-
-function playWelcomeAnimation(){
-  if(welcomePlayed) return;
-  welcomePlayed = true;
-  welcomeOverlay.classList.remove("show");
-  void welcomeOverlay.offsetWidth;
-  welcomeOverlay.classList.add("show");
-  setTimeout(() => welcomeOverlay.classList.remove("show"), 3700);
-}
-
-function createClickEffect(x, y){
-  for(let i = 0; i < 2; i++){
-    const ripple = document.createElement("span");
-    ripple.className = "click-ripple" + (i === 1 ? " second" : "");
-    ripple.style.left = x + "px";
-    ripple.style.top = y + "px";
-    document.body.appendChild(ripple);
-    setTimeout(() => ripple.remove(), 1100);
-  }
-
-  const spices = ["🌶️","✨","🍋","🔥","💛"];
-  for(let i = 0; i < 8; i++){
-    const particle = document.createElement("span");
-    const angle = Math.random() * Math.PI * 2;
-    const distance = 42 + Math.random() * 78;
-
-    particle.className = "click-particle";
-    particle.textContent = spices[Math.floor(Math.random() * spices.length)];
-    particle.style.left = x + "px";
-    particle.style.top = y + "px";
-    particle.style.setProperty("--bx", Math.cos(angle) * distance + "px");
-    particle.style.setProperty("--by", (Math.sin(angle) * distance - 42) + "px");
-
-    document.body.appendChild(particle);
-    setTimeout(() => particle.remove(), 1000);
-  }
-}
-
-document.addEventListener("pointerdown", event => {
-  createClickEffect(event.clientX, event.clientY);
-  playWelcomeAnimation();
-});
-
-/* Cursor glow + floating parallax */
-const glow = document.querySelector(".cursor-glow");
-window.addEventListener("pointermove", event => {
-  glow.style.left = event.clientX + "px";
-  glow.style.top = event.clientY + "px";
-
-  const moveX = (event.clientX / innerWidth - .5) * 18;
-  const moveY = (event.clientY / innerHeight - .5) * 14;
-
-  document.querySelectorAll(".float-icon").forEach((icon, index) => {
-    const depth = (index % 3 + 1) * .45;
-    icon.style.translate = `${moveX * depth}px ${moveY * depth}px`;
-  });
-});
-
-/* Scroll progress */
-const progress = document.querySelector(".scroll-progress");
-window.addEventListener("scroll", () => {
-  const max = document.documentElement.scrollHeight - innerHeight;
-  progress.style.width = (max > 0 ? scrollY / max * 100 : 0) + "%";
-}, {passive:true});
-
-/* Card spotlight + tilt, also for cards created by script.js */
-function enhanceCards(){
-  document.querySelectorAll(
-    ".card-section,.grid > *,#blogList > *,#topSpicyList > *,#tasteMatchList > *"
-  ).forEach(card => {
-    if(card.dataset.tiltReady) return;
-    card.dataset.tiltReady = "true";
-    card.classList.add("reveal-card");
-
-    card.addEventListener("pointermove", event => {
-      const rect = card.getBoundingClientRect();
-      const x = event.clientX - rect.left;
-      const y = event.clientY - rect.top;
-      card.style.setProperty("--mx", (x / rect.width * 100) + "%");
-      card.style.setProperty("--my", (y / rect.height * 100) + "%");
-    });
-  });
-}
-
-enhanceCards();
-new MutationObserver(enhanceCards).observe(document.body, {childList:true, subtree:true});
+/* ticker built once, no duplicate markup */
+const tastes=[["Sweet","Stories 🍯"],["Spicy","Confessions 🌶"],["Tangy","Twists 🍋"],["Comfort","Memories 🍚"],["City","Thali Battle 🏆"],["Today's","Chutney 🥣"],["Secret","Katori 🤫"],["Thali","For Two 💞"]];
+tickerTrack.innerHTML=[...tastes,...tastes].map(t=>`<span><b>${t[0]}</b> ${t[1]}</span>`).join("");
+/* welcome toast once per session, not full-screen */
+if(!sessionStorage.ttWelcome){sessionStorage.ttWelcome=1;
+ setTimeout(()=>{toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),2600)},500);}
+/* reveal once */
+const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){
+ e.target.style.transitionDelay=(i%3*60)+"ms";e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.1});
+document.querySelectorAll(".card-section,.hero").forEach(el=>{el.classList.add("reveal");io.observe(el);});
 </script>
-
 <script type="module" src="script.js"></script>
 </body>
 </html>
